@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="th" data-lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IDEAL8 Group — Technology × Creative Solutions</title>
+  <meta name="description" content="IDEAL8 Group — บริษัทชั้นนำด้าน System Integration, Studio Production และ Creative Content">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-frame">
+
+    <!-- ═══ Top Nav ═══ -->
+    <header class="top-nav">
+      <a href="#home" class="top-nav__brand">
+        <span class="brand-spike" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 3v5M12 16v5M3 12h5M16 12h5M6.3 6.3l3.5 3.5M14.2 14.2l3.5 3.5M6.3 17.7l3.5-3.5M14.2 9.8l3.5-3.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="top-nav__logo">IDEAL8</span>
+      </a>
+      <nav class="top-nav__menu" aria-label="Main navigation">
+        <a href="#home"><span class="th">หน้าแรก</span><span class="en">Home</span></a>
+        <a href="#about"><span class="th">เกี่ยวกับเรา</span><span class="en">About</span></a>
+        <a href="#engineering"><span class="th">วิศวกรรม</span><span class="en">Engineering</span></a>
+        <a href="#studio"><span class="th">สตูดิโอ</span><span class="en">Studio</span></a>
+        <a href="#production"><span class="th">โปรดักชั่น</span><span class="en">Production</span></a>
+        <a href="#partner"><span class="th">พาร์ทเนอร์</span><span class="en">Partners</span></a>
+        <a href="#contact"><span class="th">ติดต่อ</span><span class="en">Contact</span></a>
+      </nav>
+      <div class="top-nav__actions">
+        <div class="lang-toggle">
+          <button data-lang="th" class="active">TH</button>
+          <button data-lang="en">EN</button>
+        </div>
+        <span class="phone-callout">02-XXX-XXXX</span>
+        <a href="#contact" class="btn-primary">
+          <span class="th">ติดต่อเรา</span>
+          <span class="en">Contact Us</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- ═══ Hero ═══ -->
+    <section id="home" class="hero-band">
+      <div class="hero-band__grid">
+        <div>
+          <h1 class="hero-band__title">
+            <span class="th">เทคโนโลยี × ความสร้างสรรค์<br>โซลูชันครบวงจร</span>
+            <span class="en">Technology × Creative<br>Complete Solutions</span>
+          </h1>
+          <p class="hero-band__subtitle">
+            <span class="th">ออกแบบ ติดตั้ง ระบบเทคโนโลยี ผลิตสื่อสร้างสรรค์ ครบจบในที่เดียว ตั้งแต่งานวิศวกรรม ระบบภาพเสียง สตูดิโอ ไปจนถึงโปรดักชั่นและอีเวนต์</span>
+            <span class="en">Design, install, and integrate technology systems. Produce creative media — all in one place. From engineering and AV systems to studio production and events.</span>
+          </p>
+          <div class="hero-band__actions">
+            <a href="#engineering" class="btn-primary">
+              <span class="th">สำรวจบริการ</span>
+              <span class="en">Explore Services</span>
+            </a>
+            <a href="#contact" class="btn-secondary">
+              <span class="th">ติดต่อเรา</span>
+              <span class="en">Contact Us</span>
+            </a>
+          </div>
+        </div>
+        <aside class="ide-mockup-card">
+          <div class="ide-mockup-card__toolbar">
+            <span class="timeline-pill timeline-pill--thinking">Thinking</span>
+            <span class="timeline-pill timeline-pill--grep">Grepping</span>
+            <span class="timeline-pill timeline-pill--read">Reading</span>
+            <span class="timeline-pill timeline-pill--edit">Editing</span>
+            <span class="timeline-pill timeline-pill--done">Done</span>
+          </div>
+          <div class="ide-mockup-card__body">
+            <div class="ide-mockup-card__label">System Integration</div>
+            <div class="ide-mockup-card__title">
+              <span class="th">เทคโนโลยีที่ทำงานจริง</span>
+              <span class="en">Technology That Works</span>
+            </div>
+            <div class="ide-pane code-window">
+              <span class="hl">// IDEAL8 Stack</span><br>
+              <span class="kw">const</span> services = [<span class="str">'AV'</span>, <span class="str">'CCTV'</span>, <span class="str">'Network'</span>];<br>
+              <span class="kw">import</span> { NDI, Dante, Wowza } <span class="kw">from</span> <span class="str">'studio'</span>;<br>
+              <span class="hl">→ complete solutions</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ═══ BU Cards ═══ -->
+    <section class="section-band section-band--soft">
+      <div class="section-head">
+        <h2 class="section-head__title">
+          <span class="th">หน่วยธุรกิจหลัก</span>
+          <span class="en">Core Business Units</span>
+        </h2>
+      </div>
+      <div class="card-grid">
+        <article class="feature-card">
+          <div class="feature-card__photo">
+            <span class="th">ภาพ: ระบบ AV</span>
+            <span class="en">Photo: AV System</span>
+          </div>
+          <div class="feature-card__tag"><span class="badge-pill">Engineering</span></div>
+          <h3 class="feature-card__title">
+            <span class="th">วิศวกรรม</span>
+            <span class="en">Engineering</span>
+          </h3>
+          <p class="feature-card__desc">
+            <span class="th">ออกแบบ ติดตั้ง ระบบ M&E ครบวงจร — AV, CCTV, Network, Solar Cell, System Integration</span>
+            <span class="en">Design and install complete M&E systems — AV, CCTV, Network, Solar Cell, System Integration</span>
+          </p>
+          <a href="#engineering" class="text-link"><span class="th">ดูรายละเอียด</span><span class="en">Learn more</span></a>
+        </article>
+        <article class="feature-card">
+          <div class="feature-card__photo">
+            <span class="th">ภาพ: สตูดิโอ</span>
+            <span class="en">Photo: Studio</span>
+          </div>
+          <div class="feature-card__tag"><span class="badge-pill">Studio</span></div>
+          <h3 class="feature-card__title">IDEAL8 Studio</h3>
+          <p class="feature-card__desc">
+            <span class="th">สตูดิโอถ่ายทำ บันทึกเสียง ควบคุม 3 ชั้น — Studio A, Studio B, Recording Room</span>
+            <span class="en">Production studio with recording, control — 3 floors — Studio A, Studio B, Recording Room</span>
+          </p>
+          <a href="#studio" class="text-link"><span class="th">ดูรายละเอียด</span><span class="en">Learn more</span></a>
+        </article>
+        <article class="feature-card">
+          <div class="feature-card__photo">
+            <span class="th">ภาพ: โปรดักชั่น</span>
+            <span class="en">Photo: Production</span>
+          </div>
+          <div class="feature-card__tag"><span class="badge-pill">Production</span></div>
+          <h3 class="feature-card__title">
+            <span class="th">โปรดักชั่น</span>
+            <span class="en">Production</span>
+          </h3>
+          <p class="feature-card__desc">
+            <span class="th">ผลิตสื่อ วิดีโอ ดนตรี อีเวนต์ คอนเสิร์ต รายการสัมภาษณ์ สารคดี</span>
+            <span class="en">Media production, video, music, events, concerts, interviews, documentaries</span>
+          </p>
+          <a href="#production" class="text-link"><span class="th">ดูรายละเอียด</span><span class="en">Learn more</span></a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ═══ ABOUT ═══ -->
+    <section id="about" class="section-band">
+      <div class="section-head">
+        <h2 class="section-head__title">
+          <span class="th">เกี่ยวกับเรา</span>
+          <span class="en">About Us</span>
+        </h2>
+        <p class="section-head__lead">
+          <span class="th">จุดเด่นร่วมของ IDEAL8 Group — เชื่อมโยงเทคโนโลยี งานระบบ และงานสร้างสรรค์</span>
+          <span class="en">IDEAL8 Group — Combined Strengths bridging technology, engineering systems, and creative work</span>
+        </p>
+      </div>
+      <div class="content-block">
+        <p>
+          <span class="th">IDEAL8 Group มีจุดแข็งในการทำงานที่เชื่อมโยงกันระหว่าง เทคโนโลยี งานระบบ และงานสร้างสรรค์ ทำให้สามารถให้บริการได้ครบวงจร ตั้งแต่การออกแบบระบบ เทคนิคการผลิต การควบคุมคุณภาพ ไปจนถึงการสร้างเนื้อหาและการนำเสนอผลงาน</span>
+          <span class="en">IDEAL8 Group excels at bridging technology, engineering systems, and creative work — delivering end-to-end solutions from system design and production techniques to quality control, content creation, and presentation.</span>
+        </p>
+        <p>
+          <span class="th">จุดเด่นสำคัญคือสามารถเข้าใจทั้งฝั่งวิศวกรรมและฝั่งครีเอทีฟ จึงเหมาะกับโครงการที่ต้องการทั้งความถูกต้องทางเทคนิค ความสวยงามในการนำเสนอ และประสิทธิภาพในการใช้งานจริง</span>
+          <span class="en">Our key advantage is understanding both engineering and creative sides — ideal for projects requiring technical precision, visual excellence, and real-world performance.</span>
+        </p>
+      </div>
+
+      <div class="section-head section-head--compact section-head--sm">
+        <h2 class="section-head__title">
+          <span class="th">เส้นทางของเรา</span>
+          <span class="en">Our Milestone</span>
+        </h2>
+      </div>
+      <div class="milestone-list">
+        <div class="milestone__item">
+          <span class="milestone__year">2556</span>
+          <span class="milestone__text">
+            <span class="th">ก่อตั้ง บริษัท ไอเดียล อินโนเวชั่น ซัพพลาย แอนด์ เซอร์วิส จำกัด — ให้บริการงานติดตั้ง Network ให้ลูกค้าเอกชนและราชการ</span>
+            <span class="en">Founded as Ideal Innovation Supply & Co., Ltd. — providing network installation for private and government clients</span>
+          </span>
+        </div>
+        <div class="milestone__item">
+          <span class="milestone__year">2560</span>
+          <span class="milestone__text">
+            <span class="th">เปลี่ยนชื่อเป็น บริษัท ไอเดียล8 จำกัด ทุนจดทะเบียน 5,000,000 บาท เพิ่มส่วนงานระบบภาพและเสียง</span>
+            <span class="en">Renamed to IDEAL8 Co., Ltd. with 5M THB registered capital. Added AV systems division</span>
+          </span>
+        </div>
+        <div class="milestone__item">
+          <span class="milestone__year">2561</span>
+          <span class="milestone__text">
+            <span class="th">เพิ่ม Fiber Optic, MA CCTV กองทัพอากาศ, เป็น partner กับ NEC, เริ่มงาน Live Streaming</span>
+            <span class="en">Added Fiber Optic, CCTV MA for Royal Thai Air Force, partnered with NEC, launched Live Streaming services</span>
+          </span>
+        </div>
+        <div class="milestone__item">
+          <span class="milestone__year">2562</span>
+          <span class="milestone__text">
+            <span class="th">MA ระบบภาพเสียงให้โรงเรียนกำเนิดวิทย์, EECi วังจันทร์ ระยอง, เป็นตัวแทนจำหน่าย iSEMC, Engle Mount</span>
+            <span class="en">AV MA for Kanidwittaya School, EECi Wangchan Rayong. Became distributor for iSEMC and Engle Mount</span>
+          </span>
+        </div>
+        <div class="milestone__item">
+          <span class="milestone__year">2563</span>
+          <span class="milestone__text">
+            <span class="th">สร้างสตูดิโอ — NDI, Dante, Wowza Server, Acoustic Design, ให้เช่า Internet Bonding</span>
+            <span class="en">Built studio — NDI, Dante, Wowza Server, Acoustic Design. Launched Internet Bonding rental service</span>
+          </span>
+        </div>
+        <div class="milestone__item">
+          <span class="milestone__year">2564</span>
+          <span class="milestone__text">
+            <span class="th">เปิด บริษัท ลงแขก โปรดักชั่น จำกัด ทุนจดทะเบียน 5,000,000 บาท — Video Production, Music, Event</span>
+            <span class="en">Founded Longkaek Production Co., Ltd. with 5M THB capital — Video Production, Music, Event</span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ ENGINEERING ═══ -->
+    <section id="engineering" class="section-band section-band--soft">
+      <div class="section-head">
+        <h2 class="section-head__title">
+          <span class="th">วิศวกรรม</span>
+          <span class="en">Engineering</span>
+        </h2>
+        <p class="section-head__lead">
+          <span class="th">บริษัท ไอเดียล8 จำกัด — ออกแบบ ติดตั้ง และให้บริการระบบเทคโนโลยีแบบครบวงจร</span>
+          <span class="en">IDEAL8 Co., Ltd. — designs, installs, and provides technology systems end-to-end</span>
+        </p>
+      </div>
+      <div class="card-grid">
+        <article class="product-mockup-card">
+          <div class="feature-card__tag"><span class="badge-pill badge-pill--elevated">AV</span></div>
+          <h3 class="product-mockup-card__title">AV System</h3>
+          <ul class="service-list">
+            <li><span class="th">ระบบภาพและเสียง ห้องประชุม</span><span class="en">Conference room AV systems</span></li>
+            <li><span class="th">Video Wall / LED Full Color</span><span class="en">Video Wall / LED Full Color</span></li>
+            <li><span class="th">ระบบ Conference</span><span class="en">Conference systems</span></li>
+            <li><span class="th">Digital Signage</span><span class="en">Digital Signage</span></li>
+          </ul>
+        </article>
+        <article class="product-mockup-card">
+          <div class="feature-card__tag"><span class="badge-pill badge-pill--elevated">Security</span></div>
+          <h3 class="product-mockup-card__title">CCTV & Security</h3>
+          <ul class="service-list">
+            <li><span class="th">กล้อง IP Camera / NVR / PoE</span><span class="en">IP Camera / NVR / PoE</span></li>
+            <li><span class="th">ระบบรักษาความปลอดภัย</span><span class="en">Security systems</span></li>
+            <li><span class="th">ระบบ Access Control</span><span class="en">Access Control systems</span></li>
+            <li><span class="th">MA ระบบกล้องวงจรปิด</span><span class="en">CCTV maintenance</span></li>
+          </ul>
+        </article>
+        <article class="product-mockup-card">
+          <div class="feature-card__tag"><span class="badge-pill badge-pill--elevated">Network</span></div>
+          <h3 class="product-mockup-card__title">Network</h3>
+          <ul class="service-list">
+            <li><span class="th">LAN Cat6 / Cat6A</span><span class="en">LAN Cat6 / Cat6A</span></li>
+            <li><span class="th">Fiber Optic</span><span class="en">Fiber Optic</span></li>
+            <li><span class="th">Patch Panel / Network Rack</span><span class="en">Patch Panel / Network Rack</span></li>
+            <li><span class="th">Core Switch / Access Switch</span><span class="en">Core Switch / Access Switch</span></li>
+          </ul>
+        </article>
+        <article class="product-mockup-card">
+          <div class="feature-card__tag"><span class="badge-pill badge-pill--elevated">Broadcast</span></div>
+          <h3 class="product-mockup-card__title">Live Broadcasting</h3>
+          <ul class="service-list">
+            <li><span class="th">ระบบ Multicamera</span><span class="en">Multicamera systems</span></li>
+            <li><span class="th">Video Switcher & Recording</span><span class="en">Video Switcher & Recording</span></li>
+            <li><span class="th">Streaming Server (Wowza)</span><span class="en">Streaming Server (Wowza)</span></li>
+            <li><span class="th">Internet Bonding</span><span class="en">Internet Bonding</span></li>
+          </ul>
+        </article>
+        <article class="product-mockup-card">
+          <div class="feature-card__tag"><span class="badge-pill badge-pill--elevated">Studio</span></div>
+          <h3 class="product-mockup-card__title">Studio System</h3>
+          <ul class="service-list">
+            <li><span class="th">Acoustic Design</span><span class="en">Acoustic Design</span></li>
+            <li><span class="th">Recording Studio</span><span class="en">Recording Studio</span></li>
+            <li><span class="th">ระบบ NDI / Dante</span><span class="en">NDI / Dante systems</span></li>
+            <li><span class="th">ระบบกันเสียง</span><span class="en">Sound isolation</span></li>
+          </ul>
+        </article>
+        <article class="product-mockup-card">
+          <div class="feature-card__tag"><span class="badge-pill badge-pill--elevated">Integration</span></div>
+          <h3 class="product-mockup-card__title">IoT & Solar</h3>
+          <ul class="service-list">
+            <li><span class="th">ระบบ IoT</span><span class="en">IoT systems</span></li>
+            <li><span class="th">Solar Cell</span><span class="en">Solar Cell</span></li>
+            <li><span class="th">System Integration</span><span class="en">System Integration</span></li>
+            <li><span class="th">M&E Cabling</span><span class="en">M&E Cabling</span></li>
+          </ul>
+        </article>
+      </div>
+      <div class="partners-band partners-band--dark">
+        <h3 class="mb-md">
+          <span class="th">พาร์ทเนอร์ด้านวิศวกรรม</span>
+          <span class="en">Engineering Partners</span>
+        </h3>
+        <p>NEC · iSEMC · Engle Mount · Kiloview Thailand</p>
+        <p class="mt-sm">
+          <span class="th">ตัวแทนจำหน่าย Kiloview Thailand — </span>
+          <span class="en">Authorized Distributor Kiloview Thailand — </span>
+          <a href="https://www.kiloviewthailand.com" target="_blank" rel="noopener">kiloviewthailand.com</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ═══ STUDIO ═══ -->
+    <section id="studio" class="section-band">
+      <div class="section-head">
+        <h2 class="section-head__title">IDEAL8 Studio</h2>
+        <p class="section-head__lead">
+          <span class="th">สตูดิโอถ่ายทำและบันทึกเสียง 3 ชั้น พร้อมอุปกรณ์ระดับมืออาชีพ</span>
+          <span class="en">A 3-floor production and recording studio with professional equipment for Live Streaming, Video Production, Music Production, Conference, and Virtual Events</span>
+        </p>
+      </div>
+      <div class="card-grid card-grid--2col">
+        <article class="feature-card">
+          <div class="feature-card__photo"><span class="th">ภาพ: Studio A</span><span class="en">Photo: Studio A</span></div>
+          <div class="feature-card__tag"><span class="badge-pill">8×10×7m</span></div>
+          <h3 class="feature-card__title">Studio A</h3>
+          <p class="feature-card__desc">
+            <span class="th">สตูดิโอหลักขนาดใหญ่ สำหรับถ่ายทำ Multicamera, Live Session, Concert, Event</span>
+            <span class="en">Main large studio for Multicamera production, Live Sessions, Concerts, Events</span>
+          </p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-card__photo"><span class="th">ภาพ: Studio B</span><span class="en">Photo: Studio B</span></div>
+          <div class="feature-card__tag"><span class="badge-pill">8×8×4m</span></div>
+          <h3 class="feature-card__title">Studio B</h3>
+          <p class="feature-card__desc">
+            <span class="th">สตูดิโอขนาดกลาง สำหรับงาน Interview, Podcast, Recording</span>
+            <span class="en">Medium studio for Interviews, Podcasts, Recording</span>
+          </p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-card__tag"><span class="badge-pill">Acoustic</span></div>
+          <h3 class="feature-card__title"><span class="th">ห้องบันทึกเสียง</span><span class="en">Recording Room</span></h3>
+          <p class="feature-card__desc">
+            <span class="th">ห้องบันทึกเสียงมาตรฐาน สำหรับ Music Production, Mixing, Mastering</span>
+            <span class="en">Standard recording room for Music Production, Mixing, Mastering</span>
+          </p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-card__tag"><span class="badge-pill">Control</span></div>
+          <h3 class="feature-card__title"><span class="th">ห้องควบคุม</span><span class="en">Control Room</span></h3>
+          <p class="feature-card__desc">
+            <span class="th">ห้องควบคุมการถ่ายทำ ระบบ Switcher, Streaming, Recording</span>
+            <span class="en">Production control room — Switcher, Streaming, Recording systems</span>
+          </p>
+        </article>
+      </div>
+
+      <!-- Rate Card: Studio Rental -->
+      <div id="studio-rates" class="rate-card-block">
+        <div class="rate-card-block__header">
+          <h3 class="rate-card-block__title">
+            <span class="th">อัตราค่าเช่าสตูดิโอ 2026</span>
+            <span class="en">Studio Rental 2026</span>
+          </h3>
+          <p class="rate-card-block__note">
+            <span class="th">ห้อง 8×10m สูง 7m · LED Wall 5.5×3.5m · PA System · Lighting Grid — Private/Pro · ราคายังไม่รวม VAT 7%</span>
+            <span class="en">8×10m room, 7m height · LED Wall 5.5×3.5m · PA · Lighting Grid — Private/Pro · Prices exclude 7% VAT</span>
+          </p>
+        </div>
+        <div class="rate-card-table-wrap">
+          <table class="rate-card-table">
+            <thead>
+              <tr>
+                <th><span class="th">แพ็กเกจ</span><span class="en">Tier</span></th>
+                <th><span class="th">ราคา (฿)</span><span class="en">Price (฿)</span></th>
+                <th><span class="th">ขั้นต่ำ / หน่วย</span><span class="en">Min / Unit</span></th>
+                <th><span class="th">รวมอะไร</span><span class="en">Includes</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="rate-card-table__service">Dry Hire</td>
+                <td class="rate-card-table__price">3,500<span class="th">/ชม.</span><span class="en">/hr</span></td>
+                <td><span class="th">ขั้นต่ำ 4 ชม. = 14,000</span><span class="en">Min. 4 hrs = 14,000</span></td>
+                <td class="rate-card-table__note">
+                  <span class="th">พื้นที่ + house lighting + PA · ไม่เปิด LED · ไม่รวม crew</span>
+                  <span class="en">Space + house lighting + PA · LED off · Crew not included</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="rate-card-table__service">
+                  <span class="th">LED Virtual Production — ครึ่งวัน</span>
+                  <span class="en">LED Virtual Production — Half Day</span>
+                </td>
+                <td class="rate-card-table__price">28,000</td>
+                <td><span class="th">ครึ่งวัน (4 ชม.)</span><span class="en">Half day (4 hrs)</span></td>
+                <td class="rate-card-table__note">
+                  <span class="th">เปิด LED Wall + technician + content playback · ไม่รวม production crew</span>
+                  <span class="en">LED Wall + technician + content playback · Production crew not included</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="rate-card-table__service">
+                  <span class="th">LED Virtual Production — เต็มวัน</span>
+                  <span class="en">LED Virtual Production — Full Day</span>
+                </td>
+                <td class="rate-card-table__price">48,000</td>
+                <td><span class="th">เต็มวัน (8 ชม.)</span><span class="en">Full day (8 hrs)</span></td>
+                <td class="rate-card-table__note">
+                  <span class="th">LED Wall + technician ตลอดวัน + content playback</span>
+                  <span class="en">LED Wall + technician all day + content playback</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="rate-card-table__service">Private Full-Day Buyout</td>
+                <td class="rate-card-table__price">60,000</td>
+                <td><span class="th">เต็มวัน · exclusive</span><span class="en">Full day · exclusive</span></td>
+                <td class="rate-card-table__note">
+                  <span class="th">เหมาทั้งห้องแบบส่วนตัว + LED + technician + ความเป็นส่วนตัวเต็มที่</span>
+                  <span class="en">Full private buyout + LED + technician + full privacy</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h4 class="rate-card-subtitle"><span class="th">Add-on ห้องสตูดิโอ</span><span class="en">Studio Add-ons</span></h4>
+        <div class="rate-card-table-wrap">
+          <table class="rate-card-table">
+            <thead>
+              <tr>
+                <th><span class="th">รายการ</span><span class="en">Item</span></th>
+                <th><span class="th">ราคา (฿)</span><span class="en">Price (฿)</span></th>
+                <th><span class="th">หน่วย</span><span class="en">Unit</span></th>
+                <th><span class="th">หมายเหตุ</span><span class="en">Notes</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="rate-card-table__service">
+                  <span class="th">LED Content Design</span>
+                  <span class="en">LED Content Design</span>
+                </td>
+                <td class="rate-card-table__price">8,000</td>
+                <td><span class="th">ต่อฉาก</span><span class="en">Per scene</span></td>
+                <td class="rate-card-table__note">
+                  <span class="th">ออกแบบ background สำหรับ LED wall</span>
+                  <span class="en">Background design for LED wall</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="rate-card-table__service">
+                  <span class="th">Studio Operator / Technician</span>
+                  <span class="en">Studio Operator / Technician</span>
+                </td>
+                <td class="rate-card-table__price">2,500</td>
+                <td><span class="th">ต่อวัน</span><span class="en">Per day</span></td>
+                <td class="rate-card-table__note">
+                  <span class="th">ถ้าจอง Dry Hire แล้วต้องการคนคุมระบบ</span>
+                  <span class="en">For Dry Hire bookings needing on-site operator</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="rate-card-table__service">
+                  <span class="th">ทีม Production (DOP/Sound/Light)</span>
+                  <span class="en">Production Crew (DOP/Sound/Light)</span>
+                </td>
+                <td class="rate-card-table__price">—</td>
+                <td>—</td>
+                <td class="rate-card-table__note">
+                  <span class="th">ตามอัตรา Crew Rates · ติดต่อสอบถาม</span>
+                  <span class="en">Per crew rate card · Contact for quote</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="rate-card-table__service">
+                  <span class="th">เก็บฉาก / Setup พิเศษ</span>
+                  <span class="en">Special Set / Setup</span>
+                </td>
+                <td class="rate-card-table__price">5,000+</td>
+                <td><span class="th">เริ่มต้น</span><span class="en">From</span></td>
+                <td class="rate-card-table__note"><span class="th">ตาม scope</span><span class="en">Scope-dependent</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="content-block text-center">
+        <h3 class="mb-md"><span class="th">ผังสตูดิโอ 3 ชั้น</span><span class="en">Studio Floorplan — 3 Floors</span></h3>
+        <div class="floorplan-frame">
+          <p>
+            <span class="th">[ ใส่ภาพ Floorplan ที่นี่ ]<br>ชั้น 1: Garden, VIP Living, Kitchen, Recording Room<br>ชั้น 2: Studio A (8×10×7m), Living Zone<br>ชั้น 3: Control Room, Studio B (8×8×4m)</span>
+            <span class="en">[ Insert Floorplan Image Here ]<br>Floor 1: Garden, VIP Living, Kitchen, Recording Room<br>Floor 2: Studio A (8×10×7m), Living Zone<br>Floor 3: Control Room, Studio B (8×8×4m)</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ PRODUCTION ═══ -->
+    <section id="production" class="section-band section-band--soft">
+      <div class="section-head">
+        <h2 class="section-head__title"><span class="th">โปรดักชั่น</span><span class="en">Production</span></h2>
+        <p class="section-head__lead">
+          <span class="th">บริษัท ลงแขก โปรดักชั่น จำกัด — ผลิตสื่อสร้างสรรค์ อีเวนต์ ดนตรี คอนเสิร์ต</span>
+          <span class="en">Longkaek Production Co., Ltd. — creative media production, events, music, concerts, interviews, and cultural content</span>
+        </p>
+      </div>
+      <div class="card-grid card-grid--2col">
+        <article class="feature-card">
+          <div class="feature-card__tag"><span class="badge-pill">Video</span></div>
+          <h3 class="feature-card__title"><span class="th">วิดีโอ โปรดักชั่น</span><span class="en">Video Production</span></h3>
+          <ul class="service-list">
+            <li><span class="th">ผลิตรายการและวิดีโอคอนเทนต์</span><span class="en">TV shows and video content</span></li>
+            <li><span class="th">Multicamera Production</span><span class="en">Multicamera Production</span></li>
+            <li><span class="th">สารคดี ดนตรี วัฒนธรรม</span><span class="en">Music & cultural documentaries</span></li>
+            <li><span class="th">Content สำหรับ YouTube, FB, TikTok</span><span class="en">Content for YouTube, FB, TikTok</span></li>
+          </ul>
+        </article>
+        <article class="feature-card">
+          <div class="feature-card__tag"><span class="badge-pill">Music</span></div>
+          <h3 class="feature-card__title"><span class="th">ดนตรี โปรดักชั่น</span><span class="en">Music Production</span></h3>
+          <ul class="service-list">
+            <li><span class="th">Live Session</span><span class="en">Live Session</span></li>
+            <li><span class="th">บันทึกเสียง Mixing & Mastering</span><span class="en">Recording, Mixing & Mastering</span></li>
+            <li><span class="th">เพลง Tribute / Cover / Special</span><span class="en">Tribute / Cover / Special songs</span></li>
+            <li><span class="th">โปรโมตศิลปินและผลงานเพลง</span><span class="en">Artist and music promotion</span></li>
+          </ul>
+        </article>
+        <article class="feature-card">
+          <div class="feature-card__tag"><span class="badge-pill">Events</span></div>
+          <h3 class="feature-card__title"><span class="th">อีเวนต์ & คอนเสิร์ต</span><span class="en">Events & Concerts</span></h3>
+          <ul class="service-list">
+            <li><span class="th">คอนเสิร์ต ขนาดเล็ก–กลาง</span><span class="en">Small–medium concerts</span></li>
+            <li><span class="th">Event & Party Planner</span><span class="en">Event & Party Planner</span></li>
+            <li><span class="th">ระบบเสียง แสง เวที</span><span class="en">Sound, lighting, stage systems</span></li>
+            <li><span class="th">Press Conference</span><span class="en">Press Conference</span></li>
+          </ul>
+        </article>
+        <article class="feature-card">
+          <div class="feature-card__tag"><span class="badge-pill">Travel</span></div>
+          <h3 class="feature-card__title">Trip Organizer</h3>
+          <ul class="service-list">
+            <li><span class="th">Incentive Group (In/Out bound)</span><span class="en">Incentive Group (In/Out bound)</span></li>
+            <li><span class="th">Corporate Outing</span><span class="en">Corporate Outing</span></li>
+            <li><span class="th">CSR & Sustainability</span><span class="en">CSR & Sustainability</span></li>
+            <li><span class="th">Team Building & Activity</span><span class="en">Team Building & Activity</span></li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- Rate Card: Production -->
+      <div id="production-rates" class="rate-card-block">
+        <div class="rate-card-block__header">
+          <h3 class="rate-card-block__title">
+            <span class="th">อัตราค่าบริการโปรดักชั่น 2026</span>
+            <span class="en">Client Rate Card 2026</span>
+          </h3>
+          <p class="rate-card-block__note">
+            <span class="th">Private / Professional Production · Live Streaming · LED Virtual Studio · ราคาเริ่มต้น ยังไม่รวม VAT 7%</span>
+            <span class="en">Private / Professional Production · Live Streaming · LED Virtual Studio · Starting prices exclude 7% VAT</span>
+          </p>
+        </div>
+
+        <h4 class="rate-card-subtitle">Production Services</h4>
+        <div class="rate-card-table-wrap">
+          <table class="rate-card-table">
+            <thead>
+              <tr>
+                <th><span class="th">บริการ</span><span class="en">Service</span></th>
+                <th><span class="th">ราคาเริ่มต้น (฿)</span><span class="en">From (฿)</span></th>
+                <th><span class="th">รายละเอียด</span><span class="en">Details</span></th>
+                <th><span class="th">หมายเหตุ / Tier</span><span class="en">Notes / Tier</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="rate-card-table__service">Corporate Video</td>
+                <td class="rate-card-table__price">60,000</td>
+                <td>Company Profile / Interview / PR Video</td>
+                <td class="rate-card-table__note">Basic 60K · Standard 100K · Premium 180K+</td>
+              </tr>
+              <tr>
+                <td class="rate-card-table__service">TVC / Digital Commercial</td>
+                <td class="rate-card-table__price">450,000</td>
+                <td><span class="th">โฆษณาออนไลน์ / TVC / Campaign</span><span class="en">Online ads / TVC / Campaign</span></td>
+                <td class="rate-card-table__note">Online TVC 450K+ · Full TVC 700K–1.5M+</td>
+              </tr>
+              <tr>
+                <td class="rate-card-table__service">
+                  <span class="th">Music Video (Professional)</span>
+                  <span class="en">Music Video (Professional)</span>
+                </td>
+                <td class="rate-card-table__price">100,000</td>
+                <td><span class="th">MV ศิลปิน/ค่ายเพลง ระดับมืออาชีพ</span><span class="en">Professional MV for artists / labels</span></td>
+                <td class="rate-card-table__note">Basic 100K · Standard 200K–400K · Premium 500K+</td>
+              </tr>
+              <tr>
+                <td class="rate-card-table__service">
+                  <span class="th">Live Streaming (Pro Event)</span>
+                  <span class="en">Live Streaming (Pro Event)</span>
+                </td>
+                <td class="rate-card-table__price">50,000</td>
+                <td><span class="th">ถ่ายทอดสดหลายกล้อง / Hybrid Event</span><span class="en">Multi-camera live / Hybrid Event</span></td>
+                <td class="rate-card-table__note">Basic 1–2 cam 35K · Standard 3 cam 50K · Pro 80K+</td>
+              </tr>
+              <tr>
+                <td class="rate-card-table__service">
+                  <span class="th">Event Highlight / Aftermovie</span>
+                  <span class="en">Event Highlight / Aftermovie</span>
+                </td>
+                <td class="rate-card-table__price">58,000</td>
+                <td><span class="th">คลิปสรุปบรรยากาศงาน</span><span class="en">Event recap / aftermovie</span></td>
+                <td class="rate-card-table__note">Basic 58K · Standard 85K · Premium 120K+</td>
+              </tr>
+              <tr>
+                <td class="rate-card-table__service">
+                  <span class="th">Premium Branded Podcast Show</span>
+                  <span class="en">Premium Branded Podcast Show</span>
+                </td>
+                <td class="rate-card-table__price">40,000</td>
+                <td><span class="th">รายการพอดแคสต์ระดับแบรนด์ / องค์กร</span><span class="en">Branded / corporate podcast show</span></td>
+                <td class="rate-card-table__note"><span class="th">ต่อ 1 ตอน · Multi-cam · Set + Post</span><span class="en">Per episode · Multi-cam · Set + Post</span></td>
+              </tr>
+              <tr>
+                <td class="rate-card-table__service">Motion Graphic</td>
+                <td class="rate-card-table__price">45,000</td>
+                <td><span class="th">กราฟิกเคลื่อนไหว / Explainer</span><span class="en">Motion graphics / Explainer</span></td>
+                <td class="rate-card-table__note">Simple 45K · Explainer 65K–100K · Corporate 120K+</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h4 class="rate-card-subtitle"><span class="th">Creator & Short Content</span><span class="en">Creator & Short Content</span></h4>
+        <div class="rate-card-table-wrap">
+          <table class="rate-card-table">
+            <thead>
+              <tr>
+                <th><span class="th">บริการ</span><span class="en">Service</span></th>
+                <th><span class="th">ราคาเริ่มต้น (฿)</span><span class="en">From (฿)</span></th>
+                <th><span class="th">รายละเอียด</span><span class="en">Details</span></th>
+                <th><span class="th">หมายเหตุ</span><span class="en">Notes</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="rate-card-table__service"><span class="th">TikTok/Reels (ตัดต่อจาก Footage)</span><span class="en">TikTok/Reels (Edit from Footage)</span></td>
+                <td class="rate-card-table__price">5,000</td>
+                <td><span class="th">คลิปสั้น 15–60 วิ</span><span class="en">Short clip 15–60 sec</span></td>
+                <td class="rate-card-table__note"><span class="th">min 4 คลิป · Package 8–12 คลิป 25K–50K/เดือน</span><span class="en">Min 4 clips · Package 8–12 clips 25K–50K/mo</span></td>
+              </tr>
+              <tr>
+                <td class="rate-card-table__service"><span class="th">TikTok/Reels (ถ่าย+ตัดต่อ)</span><span class="en">TikTok/Reels (Shoot + Edit)</span></td>
+                <td class="rate-card-table__price">13,000</td>
+                <td><span class="th">ถ่ายทำ + ตัดต่อ 1 คลิป</span><span class="en">Shoot + edit, 1 clip</span></td>
+                <td class="rate-card-table__note"><span class="th">Package 4 คลิป 45K / 8 คลิป 80K</span><span class="en">Package 4 clips 45K / 8 clips 80K</span></td>
+              </tr>
+              <tr>
+                <td class="rate-card-table__service">
+                  <span class="th">YouTube Short (ถ่าย+ตัดต่อ)</span>
+                  <span class="en">YouTube Short (Shoot + Edit)</span>
+                </td>
+                <td class="rate-card-table__price">8,000</td>
+                <td><span class="th">คลิปสั้นแนวตั้ง</span><span class="en">Vertical short clip</span></td>
+                <td class="rate-card-table__note">Package pricing available</td>
+              </tr>
+              <tr>
+                <td class="rate-card-table__service"><span class="th">รีวิวสินค้า (Video)</span><span class="en">Product Review (Video)</span></td>
+                <td class="rate-card-table__price">10,000</td>
+                <td><span class="th">ถ่าย+ตัดต่อรีวิวสินค้า</span><span class="en">Product review shoot + edit</span></td>
+                <td class="rate-card-table__note"><span class="th">รวม script + VO พื้นฐาน</span><span class="en">Includes basic script + VO</span></td>
+              </tr>
+              <tr>
+                <td class="rate-card-table__service">
+                  <span class="th">Voice Over (Commercial/Broadcast)</span>
+                  <span class="en">Voice Over (Commercial/Broadcast)</span>
+                </td>
+                <td class="rate-card-table__price">8,000</td>
+                <td><span class="th">พากย์/บรรยายระดับโฆษณา</span><span class="en">Commercial / broadcast voice-over</span></td>
+                <td class="rate-card-table__note"><span class="th">รวม studio + editor · ไม่เกิน 3 นาที</span><span class="en">Studio + editor · up to 3 min</span></td>
+              </tr>
+              <tr>
+                <td class="rate-card-table__service">Thumbnail Design</td>
+                <td class="rate-card-table__price">3,000</td>
+                <td><span class="th">ออกแบบภาพปกคลิป</span><span class="en">Video thumbnail design</span></td>
+                <td class="rate-card-table__note"><span class="th">1 แบบ + แก้ไข 2 รอบ</span><span class="en">1 design + 2 revision rounds</span></td>
+              </tr>
+              <tr>
+                <td class="rate-card-table__service"><span class="th">Video Edit (จาก Footage)</span><span class="en">Video Edit (from Footage)</span></td>
+                <td class="rate-card-table__price">8,000</td>
+                <td><span class="th">ตัดต่อจาก footage ที่มี</span><span class="en">Edit from provided footage</span></td>
+                <td class="rate-card-table__note"><span class="th">ไม่เกิน 5 นาที · แก้ไข 2 รอบ</span><span class="en">Up to 5 min · 2 revision rounds</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="rate-card-block__note">
+          <span class="th">→ งานดนตรีล้วน (อัดเสียง · Cover · Single · Recording นักเรียน) ส่งต่อ Muse [X] Studio · พอดแคสต์ครีเอเตอร์งบประหยัด → Muse [X]</span>
+          <span class="en">→ Pure music work (recording · cover · single · student sessions) → Muse [X] Studio · Budget creator podcasts → Muse [X]</span>
+        </p>
+        <p class="rate-card-block__note">
+          <span class="th">ราคาทั้งหมดเป็นราคาเริ่มต้น · ยังไม่รวม VAT 7% · หัก ณ ที่จ่าย 3% (นิติบุคคล) · มัดจำ 50% ก่อนเริ่มงาน · งานเร่งด่วน Rush Fee +30–50%</span>
+          <span class="en">All starting prices · Exclude 7% VAT · 3% withholding tax (corporate) · 50% deposit required · Rush fee +30–50%</span>
+        </p>
+      </div>
+
+      <div class="section-head section-head--compact section-head--sm">
+        <h2 class="section-head__title"><span class="th">ผลงานเด่น</span><span class="en">Featured Works</span></h2>
+      </div>
+      <div class="card-grid">
+        <article class="feature-card">
+          <div class="feature-card__tag"><span class="badge-pill">Show</span></div>
+          <h3 class="feature-card__title"><span class="th">เชิญมาลงแขก</span><span class="en">Chern Ma Longkaek</span></h3>
+          <p class="feature-card__desc">
+            <span class="th">รายการสัมภาษณ์ดนตรี ศิลปะ และวงการบันเทิง — Multicamera, บันทึกเสียง, ตัดต่อ</span>
+            <span class="en">Music & arts interview show — Multicamera, recording, editing</span>
+          </p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-card__tag"><span class="badge-pill">Show</span></div>
+          <h3 class="feature-card__title"><span class="th">คนละเพลงเดียวกัน</span><span class="en">Khon La Pleng Diao Kan</span></h3>
+          <p class="feature-card__desc">
+            <span class="th">รายการเรื่องราวของบทเพลง เชื่อมโยงประวัติ ความทรงจำ ศิลปิน</span>
+            <span class="en">A show about songs — connecting history, memories, and artists</span>
+          </p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-card__tag"><span class="badge-pill">Live Session</span></div>
+          <h3 class="feature-card__title">Mint Passakorn Group</h3>
+          <p class="feature-card__desc">
+            <span class="th">Jazz & Tribute To American Songwriters — Live Session คุณภาพสูง</span>
+            <span class="en">Jazz & Tribute To American Songwriters — High-quality Live Session</span>
+          </p>
+        </article>
+      </div>
+      <div class="content-block text-center">
+        <a href="https://www.youtube.com/@longkaek" target="_blank" rel="noopener" class="text-link">YouTube @longkaek</a>
+        &nbsp;&nbsp;
+        <a href="https://www.facebook.com/longkaekproduction" target="_blank" rel="noopener" class="text-link">Longkaek Production</a>
+      </div>
+    </section>
+
+    <!-- ═══ PARTNERS ═══ -->
+    <section id="partner" class="section-band">
+      <div class="section-head">
+        <h2 class="section-head__title"><span class="th">พาร์ทเนอร์</span><span class="en">Partners</span></h2>
+      </div>
+      <div class="card-grid card-grid--2col">
+        <article class="feature-card">
+          <div class="feature-card__photo"><span class="th">ภาพ: Muse X</span><span class="en">Photo: Muse X</span></div>
+          <div class="feature-card__tag"><span class="badge-pill">Music Tech</span></div>
+          <h3 class="feature-card__title">Muse X Academy</h3>
+          <p class="feature-card__desc">
+            <span class="th">IDEAL8 ลงทุนห้องอัดเสียง Network Infrastructure CCTV Access Point — เป็น partner ด้านเทคโนโลยีดนตรีและ Creative Production โดยใช้ IDEAL8 Studio ทำงานร่วมกัน</span>
+            <span class="en">IDEAL8 invested in recording studio, network infrastructure, CCTV, access points — partnering on music technology and creative production via IDEAL8 Studio</span>
+          </p>
+          <a href="https://www.muse-x-academy.com" target="_blank" rel="noopener" class="text-link">muse-x-academy.com</a>
+        </article>
+        <article class="feature-card">
+          <div class="feature-card__photo"><span class="th">ภาพ: Kiloview</span><span class="en">Photo: Kiloview</span></div>
+          <div class="feature-card__tag"><span class="badge-pill">NDI / Streaming</span></div>
+          <h3 class="feature-card__title">Kiloview Thailand</h3>
+          <p class="feature-card__desc">
+            <span class="th">ตัวแทนจำหน่าย Kiloview — ผู้เชี่ยวชาญด้าน NDI, Video Encoder/Decoder, Streaming Solutions</span>
+            <span class="en">Authorized Kiloview distributor — NDI, Video Encoder/Decoder, Streaming Solutions specialist</span>
+          </p>
+          <a href="https://www.kiloviewthailand.com" target="_blank" rel="noopener" class="text-link">kiloviewthailand.com</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ═══ CTA ═══ -->
+    <section class="cta-band">
+      <h2 class="cta-band__title">
+        <span class="th">พร้อมให้คำปรึกษา</span>
+        <span class="en">Ready To Consult</span>
+      </h2>
+      <p class="cta-band__text">
+        <span class="th">ไม่ว่าจะเป็นงานระบบวิศวกรรม สตูดิโอ หรือโปรดักชั่น — ติดต่อเราได้เลย</span>
+        <span class="en">Whether engineering systems, studio, or production — contact us today</span>
+      </p>
+      <a href="#contact" class="btn-primary">
+        <span class="th">ติดต่อเรา / ขอราคา</span>
+        <span class="en">Contact Us / Get Quote</span>
+      </a>
+    </section>
+
+    <!-- ═══ CONTACT ═══ -->
+    <section id="contact" class="section-band">
+      <div class="section-head">
+        <h2 class="section-head__title"><span class="th">ติดต่อเรา</span><span class="en">Contact Us</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-info__label">
+            <span class="th">IDEAL8 Co., Ltd. (สำนักงานใหญ่)</span>
+            <span class="en">IDEAL8 Co., Ltd. (Head Office)</span>
+          </div>
+          <div class="contact-info__value">
+            39/36 ถ.พหลโยธิน 52 แยก 33<br>แขวงคลองถนน เขตสายไหม กรุงเทพฯ 10220<br><br>
+            info@i-is.co<br>02-XXX-XXXX<br><br>
+            <a href="https://www.facebook.com/ideal8studio" target="_blank" rel="noopener">Facebook: IDEAL8 Studio</a><br>
+            <a href="https://www.youtube.com/@ideal8studio374" target="_blank" rel="noopener">YouTube: IDEAL8 Studio</a>
+          </div>
+        </div>
+        <div class="contact-info">
+          <div class="contact-info__label">
+            <span class="th">ลงแขก โปรดักชั่น จำกัด</span>
+            <span class="en">Longkaek Production Co., Ltd.</span>
+          </div>
+          <div class="contact-info__value">
+            <span class="th">[ที่อยู่ — Admin จะใส่ภายหลัง]</span>
+            <span class="en">[Address — Admin to provide later]</span><br><br>
+            [Email]<br>[Phone]<br><br>
+            <a href="https://www.facebook.com/longkaekproduction" target="_blank" rel="noopener">Facebook: Longkaek Production</a><br>
+            <a href="https://www.youtube.com/@longkaek" target="_blank" rel="noopener">YouTube: @longkaek</a>
+          </div>
+        </div>
+      </div>
+      <div class="content-block text-center">
+        <h3 class="mb-md"><span class="th">ติดตามเรา</span><span class="en">Follow Us</span></h3>
+        <p>
+          LINE OA: [Admin จะใส่ภายหลัง]<br>
+          Facebook: <a href="https://www.facebook.com/ideal8studio" target="_blank" rel="noopener" class="text-link">IDEAL8 Studio</a> · <a href="https://www.facebook.com/longkaekproduction" target="_blank" rel="noopener" class="text-link">Longkaek Production</a><br>
+          YouTube: <a href="https://www.youtube.com/@ideal8studio374" target="_blank" rel="noopener" class="text-link">IDEAL8 Studio</a> · <a href="https://www.youtube.com/@longkaek" target="_blank" rel="noopener" class="text-link">@longkaek</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ═══ Footer ═══ -->
+    <footer class="footer">
+      <div class="footer__brand">
+        <span class="brand-spike" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v5M12 16v5M3 12h5M16 12h5M6.3 6.3l3.5 3.5M14.2 14.2l3.5 3.5M6.3 17.7l3.5-3.5M14.2 9.8l3.5-3.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </span>
+        <span class="footer__brand-name">IDEAL8</span>
+      </div>
+      <div class="footer__grid">
+        <div>
+          <div class="footer__col-title"><span class="th">หน่วยธุรกิจ</span><span class="en">Business Units</span></div>
+          <a href="#engineering"><span class="th">วิศวกรรม</span><span class="en">Engineering</span></a>
+          <a href="#studio">IDEAL8 Studio</a>
+          <a href="#production"><span class="th">โปรดักชั่น</span><span class="en">Production</span></a>
+        </div>
+        <div>
+          <div class="footer__col-title"><span class="th">บริษัท</span><span class="en">Company</span></div>
+          <a href="#about"><span class="th">เกี่ยวกับเรา</span><span class="en">About</span></a>
+          <a href="#partner"><span class="th">พาร์ทเนอร์</span><span class="en">Partners</span></a>
+          <a href="#contact"><span class="th">ติดต่อ</span><span class="en">Contact</span></a>
+        </div>
+        <div>
+          <div class="footer__col-title">IDEAL8</div>
+          <a href="https://www.facebook.com/ideal8studio" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.youtube.com/@ideal8studio374" target="_blank" rel="noopener">YouTube</a>
+          <a href="mailto:info@i-is.co">info@i-is.co</a>
+        </div>
+        <div>
+          <div class="footer__col-title">Longkaek</div>
+          <a href="https://www.facebook.com/longkaekproduction" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.youtube.com/@longkaek" target="_blank" rel="noopener">YouTube</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>
+          © 2024 IDEAL8 Group —
+          <a href="https://www.facebook.com/ideal8studio" target="_blank" rel="noopener">IDEAL8 Co., Ltd.</a> ·
+          <a href="https://www.facebook.com/longkaekproduction" target="_blank" rel="noopener">Longkaek Production Co., Ltd.</a>
+        </p>
+        <p class="footer__tagline">
+          <span class="th">IDEAL8 — เทคโนโลยี × ความสร้างสรรค์</span>
+          <span class="en">IDEAL8 — Technology × Creative</span>
+        </p>
+      </div>
+    </footer>
+
+  </div>
+  <script src="js/lang.js"></script>
+</body>
+</html>
