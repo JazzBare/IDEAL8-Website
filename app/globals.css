@@ -1,0 +1,9 @@
+@import "./tokens.css";
+
+:root {
+  --font-display: var(--font-inter), system-ui, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-body: var(--font-inter), system-ui, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-code: var(--font-jetbrains-mono), "Fira Code", ui-monospace, monospace;
+}
+
+@import "./style-base.css";
